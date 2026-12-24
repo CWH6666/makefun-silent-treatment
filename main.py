@@ -4,7 +4,7 @@ Drafts considered included a washer that ate the left sock after its door
 got kicked and one that heard the owner thank the dryer. The six hours of
 ignored beeping won because the washer finally gets an audience.
 
-Revision note: Give "Nothing." a beat of its own before the sock disappears.
+After the first run, I turned the last beep into a ransom demand.
 """
 
 import os
@@ -24,7 +24,10 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
-    print(f"{len(ENTRY)}/{LIMIT} characters. Beep. Oh, now you hear me.")
+    print(
+        f"{len(ENTRY)}/{LIMIT} characters. Beep. "
+        "Unload the towels and the other sock walks."
+    )
 
 
 if __name__ == "__main__":
